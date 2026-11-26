@@ -60,7 +60,7 @@ class Carrusel {
       }),
     );
 
-    $("main").append(articulo);
+    $("main").prepend(articulo);
 
     setInterval(this.cambiarFotografia.bind(this), 3000);
   }

@@ -5,7 +5,6 @@ class Formulario {
   #dureza;
   #descripcion;
   #usuario;
-  #resultado;
 
   constructor() {
     this.#puntuacion = 0;
@@ -113,13 +112,14 @@ class Formulario {
       `la dureza que has asignado a la etapa es ${this.#dureza} ` +
       `y tu descripción ${this.#descripcion}`;
 
-    if (this.#resultado) {
-      this.#resultado.replaceWith(parrafo);
+    const existente = document.querySelector("main form + p");
+
+    if (existente) {
+      existente.replaceWith(parrafo);
     } else {
       const form = document.querySelector("main form");
       form.insertAdjacentElement("afterend", parrafo);
     }
-    this.#resultado = parrafo;
   }
 }
 
