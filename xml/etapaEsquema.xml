@@ -20,13 +20,13 @@
         <referencia>https://www.aytoloja.org</referencia>
     </referencias>
     <fotografias>
-        <fotografia>xmlfotografia1.jpg</fotografia>
+        <fotografia>multimedia/xmlfotografia1.jpg</fotografia>
     </fotografias>
     <videos>
-        <video>xmlvideo1.mp4</video>
+        <video>multimedia/xmlvideo1.mp4</video>
     </videos>
     <podcasts>
-        <podcast>xmlpodcast1.mp3</podcast>
+        <podcast>multimedia/xmlpodcast1.mp3</podcast>
     </podcasts>
     <salida>
         <coordenadas>
