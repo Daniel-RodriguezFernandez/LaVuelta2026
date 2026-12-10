@@ -93,19 +93,19 @@ header nav a[aria-current="page"] {
 }
 
 /* Especificidad: 003 */
-search+nav>ol {
+header+nav>ol {
     list-style: none;
     font-size: 0.8em;
     padding-left: 0;
 }
 
 /* Especificidad: 004 */
-search+nav>ol>li {
+header+nav>ol>li {
     display: inline;
 }
 
 /* Especificidad: 014 */
-search+nav>ol>li:last-child {
+header+nav>ol>li:last-child {
     font-weight: bold;
 }
 
@@ -161,8 +161,15 @@ input[type="search"] {
 
 /* Especificidad: 002 */
 search img {
-    display: block;
+    display: inline-block;
+    vertical-align: middle;
     cursor: pointer;
+}
+
+/* Especificidad: 013 */
+div:has(search)>a>img {
+    vertical-align: middle;
+    margin-right: 0.3em;
 }
 
 /* Especificidad: 001 */

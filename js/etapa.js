@@ -197,11 +197,12 @@ class Etapa {
     etapa
       .children("referencias")
       .children("referencia")
-      .each((_, referencia) => {
+      .each((i, referencia) => {
         const url = $(referencia).text().trim();
+        const sitio = new URL(url).hostname.replace(/^www\./, "");
         const enlace = $(document.createElement("a"))
-          .attr({ href: url, target: "_blank", title: url })
-          .text(url);
+          .attr({ href: url, target: "_blank", rel: "noopener", title: url })
+          .text(`Referencia ${i + 1} (${sitio})`);
         referencias.append($(document.createElement("li")).append(enlace));
       });
     seccion.append(referencias);

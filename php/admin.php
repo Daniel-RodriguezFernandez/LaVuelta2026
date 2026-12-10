@@ -1,4 +1,3 @@
-
 <?php
 //Declarar el uso estricto de tipos
 declare(strict_types=1);
@@ -12,19 +11,15 @@ $contenidoMain = $controlador->obtenerContenidoMain();
 
 <!DOCTYPE HTML>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <title>LaVuelta2026: Administración</title>
 
-    <!-- AÑADIR 
-          metadatos author y description del proyecto 
-    <meta name="author" content="AÑADIR REALES">
-    <meta name="description" content="AÑADIR METADATOS REALES"> -->
-    
+    <meta name="description" content="Documento admin del proyecto LaVuelta2026" />
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- COMPROBAR 
-          ENLACES -->
     <link rel="icon" href="../multimedia/favicon.ico">
     <link rel="stylesheet" type="text/css" href="../estilo/estilo.css">
     <link rel="stylesheet" type="text/css" href="../estilo/layout.css">
@@ -35,53 +30,56 @@ $contenidoMain = $controlador->obtenerContenidoMain();
 
 <body>
 
-<header>
-    
-     <!-- COPIAR EL HEADER DEL PROYECTO 
+    <header>
+        <h1>
+            <a href="../index.html" title="Página de inicio de LaVuelta2026">LaVuelta2026</a>
+        </h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">
+            ☰
+        </button>
+        <nav>
+            <a href="../index.html" title="Página de inicio de LaVuelta2026">Inicio</a>
+            <a href="../ciclista.html" title="Información sobre un ciclista de LaVuelta2026">Ciclista</a>
+            <a href="../equipo.html" title="Información sobre un equipo de LaVuelta2026">Equipo</a>
+            <a href="../etapa.html" title="Información sobre una etapa de LaVuelta2026">Etapa</a>
+            <a href="../meteorologia.html" title="Previsión meteorológica de LaVuelta2026">Meteorología</a>
+            <a href="../clasificaciones.php" title="Clasificaciones de LaVuelta2026">Clasificaciones</a>
+            <a href="../juegos.html" title="Juegos sobre LaVuelta2026">Juegos</a>
+            <a href="../ayuda.html" title="Ayuda sobre el uso del sitio web LaVuelta2026">Ayuda</a>
+        </nav>
+    </header>
 
-      ACTUALIZAR LOS ENLACES TENIENDO EN CUENTA LA UBICACIÓN DE admin.php
-        href="../index.html" -- Inicio 
-        href="../ciclista.html" -- Ciclista
-        href="../equipo.html"  -- Equipo
-        href="../etapa.html" -- Etapa
-        href="../meteorologia.html" -- Meteorología
-        href="../clasificaciones.php" -- Clasificaciones
-        href="../juegos.html" -- Juegos
-        href="../ayuda.html" -- Ayuda
-      
-      -->
-    
-</header>
+    <nav aria-label="migas">
+        <ol>
+            <li>
+                <a href="../index.html" title="Página de inicio de LaVuelta2026">Inicio</a>
+            </li>
+            <li>&gt;&gt;</li>
+            <li>Admin</li>
+        </ol>
+    </nav>
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="../multimedia/buscador.png" alt="icono lupa" width="16"
+                    height="16" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar..." />
+        </search>
+        <a href="admin.php" aria-current="page" , title="Ir a la página de administración"><img
+                src="../multimedia/admin.png" alt="icono admin" width="16" height="16" />Admin</a>
+    </div>
 
-<nav aria-label="migas">
-    <!-- COPIAR LAS MIGAS DEL PROYECTO 
-     
-    ACTUALIZAR EL ENLACE A LA PÁGINA PRINCIPAL 
-        href="../index.html" 
-    AÑADIR "Admin"         
-    -->
-    
+    <main>
+        <?= $contenidoMain ?>
+    </main>
 
-</nav>
-<div>
-    <!--AÑADIR el contenedor anónimo Herramientas
-    que contiene Buscador y Admin 
-    
-    AJUSTAR la ruta de los enlaces  
-    INCORPORAR aria-current="page" en el enlace Admin-->
-
-</div>
-
-<main>
-    <!--Muestra el resultado obtenido de la invocación del método obtenerContenidoMain() de la Clase ControladorClasificaciones-->
-    
-</main>
-
-<footer>
-    <!-- COPIAR EL FOOTER DEL PROYECTO 
-    
-    -->   
-</footer>
+    <footer>
+        <p>Daniel Rodríguez Fernández</p>
+        <address>
+            <a href="mailto:UO293655@uniovi.es">UO293655@uniovi.es</a>
+        </address>
+    </footer>
 
 </body>
+
 </html>

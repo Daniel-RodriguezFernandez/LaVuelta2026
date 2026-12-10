@@ -53,7 +53,7 @@
           title="Previsión meteorológica de LaVuelta2026"
           >Meteorología</a
         >
-        <a href="clasificaciones.html" title="Clasificaciones de LaVuelta2026"
+        <a href="clasificaciones.php" title="Clasificaciones de LaVuelta2026"
           >Clasificaciones</a
         >
         <a href="juegos.html" title="Juegos sobre LaVuelta2026">Juegos</a>
@@ -65,17 +65,6 @@
         >
       </nav>
     </header>
-    <search aria-label="Buscador">
-      <label for="busqueda"
-        ><img src="multimedia/buscador.png" alt="icono lupa"
-      /></label>
-      <input
-        type="search"
-        id="busqueda"
-        aria-label="Buscar"
-        placeholder="Buscar..."
-      />
-    </search>
     <nav aria-label="migas">
       <ol>
         <li>
@@ -87,117 +76,114 @@
         <li>Ayuda</li>
       </ol>
     </nav>
+    <!-- Herramientas -->
+    <div>
+      <search aria-label="Buscador">
+        <label for="busqueda"
+          ><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16"
+        /></label>
+        <input
+          type="search"
+          id="busqueda"
+          aria-label="Buscar"
+          placeholder="Buscar..."
+        />
+      </search>
+      <a href="php/admin.php" title="Ir a la página de administración"
+        ><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />Admin</a
+      >
+    </div>
     <main>
       <h2>Ayuda</h2>
       <section>
         <h3>Inicio</h3>
         <p>
-          Es la página principal del sitio. En la parte superior aparece un
-          carrusel, "Instantáneas de LaVuelta", con cinco fotografías de La
-          Vuelta 2026 publicadas en Flickr, que cambian automáticamente cada
-          tres segundos. Debajo, el apartado "Noticias" muestra las noticias
-          más recientes sobre La Vuelta a España 2026, cada una con su titular,
-          una breve entradilla y un enlace para leerla completa en el medio que
-          la publicó. Las fotografías y las noticias se obtienen de servicios
-          externos al abrir la página, por lo que es necesaria conexión a
+          Página principal del sitio. El carrusel "Instantáneas de LaVuelta"
+          muestra cinco fotografías de La Vuelta 2026 publicadas en Flickr, que
+          cambian cada tres segundos. Debajo, el apartado "Noticias" recoge las
+          noticias más recientes de la carrera, cada una con su titular, una
+          entradilla y un enlace a la noticia completa. Ambos contenidos se
+          obtienen de servicios externos, por lo que requieren conexión a
           Internet.
         </p>
       </section>
       <section>
         <h3>Ciclista</h3>
         <p>
-          Muestra la información del ciclista Timo Roosen. En el apartado "Datos
-          personales" aparecen su nombre completo, su fecha de nacimiento, su
-          país, su equipo y su dorsal, junto a una fotografía del ciclista que
-          se adapta al tamaño de la pantalla del dispositivo (móvil, tableta u
-          ordenador). El apartado "Datos equipos" recoge los equipos en los que
-          ha corrido a lo largo de su carrera y el apartado "Temporada 2025"
-          muestra una tabla con sus resultados de esa temporada: carreras
-          disputadas, días de competición, kilómetros recorridos, podios,
-          abandonos y sus puestos en las clasificaciones general y por puntos de
-          La Vuelta 2025. Por último, el apartado "Multimedia" contiene un
-          enlace a la página del equipo Team Picnic PostNL en La Vuelta, el
-          vídeo de presentación del equipo y un audio con su historia.
+          Ficha del ciclista Timo Roosen. "Datos personales" incluye su nombre,
+          fecha de nacimiento, país, equipo y dorsal, con una fotografía que se
+          adapta al tamaño de la pantalla. "Datos equipos" enumera los equipos
+          de su carrera y "Temporada 2025" resume en una tabla sus resultados
+          de esa temporada. En "Multimedia" hay un enlace a la página del Team
+          Picnic PostNL en La Vuelta, el vídeo de presentación del equipo y un
+          audio con su historia.
         </p>
       </section>
       <section>
         <h3>Equipo</h3>
         <p>
-          Presenta al equipo Team Picnic PostNL: su nombre y código UCI, su
-          país, su director deportivo, su categoría y un enlace a la página web
-          oficial del equipo. El apartado "Alineación de corredores" muestra a
-          los ocho corredores que el equipo presenta en La Vuelta 2026,
-          ordenados por dorsal. Cada corredor aparece en una tarjeta con su
-          nombre y apellidos, un icono de ciclista, su dorsal, su fecha de
-          nacimiento y su nacionalidad. Estos datos se cargan automáticamente al
-          abrir la página.
+          Ficha del Team Picnic PostNL: nombre, código UCI, país, director
+          deportivo, categoría y enlace a su web oficial. "Alineación de
+          corredores" muestra, ordenados por dorsal, los ocho corredores que
+          disputan La Vuelta 2026, cada uno en una tarjeta con su nombre,
+          dorsal, fecha de nacimiento y nacionalidad.
         </p>
       </section>
       <section>
         <h3>Etapa</h3>
         <p>
-          Permite consultar la información de la etapa Almuñécar a Loja. Al
-          abrir la página, pulsa el selector de archivos y elige el archivo XML
-          de la etapa (etapaEsquema.xml). La página se completa entonces con el
-          número, el recorrido y la fecha de la etapa, y con los siguientes
-          apartados: "Datos", con la longitud, el desnivel, las coordenadas de
-          la salida y de la meta, el tiempo del ganador y una lista de enlaces
-          de referencia que se abren en una pestaña nueva; "Clasificaciones",
-          con los tres primeros puestos de la clasificación de la etapa, de la
-          general y de la general por equipos, junto con la diferencia de
-          tiempo respecto al primero; "Multimedia", con una fotografía, un vídeo
-          y un podcast de la etapa; "Altimetría", con el perfil de la etapa; y
-          "Mapa dinámico", un mapa interactivo en el que se puede desplazar y
-          ampliar el recorrido de la etapa, con un marcador en el punto de
-          salida. Una vez cargado el archivo, el selector desaparece; para
-          cargarlo de nuevo, recarga la página.
+          Información de la etapa Almuñécar a Loja. Pulsa el selector de
+          archivos y elige el archivo XML de la etapa (etapaEsquema.xml). La
+          página mostrará entonces el número, el recorrido y la fecha de la
+          etapa, y los apartados "Datos" (longitud, desnivel, coordenadas,
+          tiempo del ganador y enlaces de referencia), "Clasificaciones" (los
+          tres primeros de la etapa, de la general y de la general por
+          equipos), "Multimedia" (fotografía, vídeo y podcast), "Altimetría"
+          (perfil de la etapa) y "Mapa dinámico" (mapa interactivo del
+          recorrido). Para cargar de nuevo el archivo, recarga la página.
         </p>
       </section>
       <section>
         <h3>Meteorología</h3>
         <p>
-          Muestra información sobre Almuñécar (España), la localidad de salida
-          de la etapa Almuñécar a Loja: su número de habitantes, su gentilicio y
-          sus coordenadas geográficas. Debajo, el apartado "El tiempo
-          meteorológico hoy" muestra el tiempo actual en Almuñécar, obtenido de
-          OpenWeatherMap: un icono con el estado del cielo, la temperatura, la
-          sensación térmica, la humedad, la presión atmosférica, la velocidad y
-          dirección del viento y las horas de salida y puesta del sol. Estos
-          datos se generan automáticamente al abrir la página.
+          Datos de Almuñécar (España), salida de la etapa: habitantes,
+          gentilicio y coordenadas. El apartado "El tiempo meteorológico hoy"
+          muestra el tiempo actual según OpenWeatherMap: estado del cielo,
+          temperatura, sensación térmica, humedad, presión, viento y horas de
+          salida y puesta del sol.
         </p>
       </section>
       <section>
         <h3>Clasificaciones</h3>
         <p>
-          Esta página está en construcción. Más adelante mostrará las
-          clasificaciones de LaVuelta2026.
+          Clasificaciones oficiales tras la última etapa disponible, cuyo
+          recorrido y fecha aparecen en el título. Se muestran tres apartados:
+          la clasificación de la etapa; la general individual, que acumula los
+          tiempos de todas las etapas con bonificaciones y penalizaciones y no
+          incluye a los corredores que han abandonado; y la general por
+          equipos, que suma en cada etapa los tres mejores tiempos de cada
+          equipo. El enlace "Volver arriba" de cada apartado lleva al inicio de
+          la página. Si todavía no se han cargado datos, la página lo indica.
         </p>
       </section>
       <section>
         <h3>Juegos</h3>
         <p>
           Contiene el juego "¿Conoces la etapa?", un cuestionario de 10
-          preguntas sobre la etapa Almuñécar a Loja: número y fecha de la etapa,
-          lugares de salida y llegada, tipo de etapa, hitos del recorrido,
-          valoración de su dureza, longitud, desnivel acumulado y una breve
-          descripción. Escribe tu nombre al final del formulario y pulsa "Enviar
-          respuestas": debajo del formulario aparecerá un mensaje con tu nombre,
-          los puntos obtenidos por las respuestas acertadas, la dureza que has
-          asignado a la etapa y tu descripción. La valoración de la dureza y la
-          descripción no puntúan.
+          preguntas sobre la etapa Almuñécar a Loja. Escribe tu nombre al final
+          y pulsa "Enviar respuestas": aparecerá un mensaje con los puntos
+          obtenidos, la dureza que has asignado a la etapa y tu descripción.
+          Estas dos últimas preguntas no puntúan.
         </p>
       </section>
       <section>
         <h3>Ayuda</h3>
         <p>
-          Este documento te ayuda a utilizar el sitio web LaVuelta2026. Aquí
-          encontrarás una explicación de cada una de las secciones del menú de
-          navegación, para que sepas qué información ofrece cada página y cómo
-          moverte por el sitio de forma sencilla. En pantallas pequeñas (móviles
-          y tabletas), el menú se oculta y se despliega pulsando el botón ☰ de
-          la cabecera. En todas las páginas tienes también un buscador: escribe
-          un texto y pulsa Intro o el icono de la lupa, y todas las apariciones
-          de ese texto en la página quedarán resaltadas.
+          Este documento explica qué ofrece cada página del sitio. En móviles y
+          tabletas, el menú de navegación se despliega con el botón ☰ de la
+          cabecera. En todas las páginas hay un buscador: escribe un texto y
+          pulsa Intro o la lupa para resaltar todas sus apariciones en la
+          página.
         </p>
       </section>
     </main>
