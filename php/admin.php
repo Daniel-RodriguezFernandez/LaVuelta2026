@@ -13,16 +13,16 @@ $contenidoMain = $controlador->obtenerContenidoMain();
 <html lang="es">
 
 <head>
-    <meta charset="UTF-8">
+    <meta charset="UTF-8" />
     <title>LaVuelta2026: Administración</title>
 
     <meta name="description" content="Documento admin del proyecto LaVuelta2026" />
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <link rel="icon" href="../multimedia/favicon.ico">
-    <link rel="stylesheet" type="text/css" href="../estilo/estilo.css">
-    <link rel="stylesheet" type="text/css" href="../estilo/layout.css">
+    <link rel="icon" type="image/x-icon" href="../multimedia/favicon.ico" />
+    <link rel="stylesheet" type="text/css" href="../estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="../estilo/layout.css" />
 
     <script src="../js/buscador.js" defer></script>
     <script src="../js/menu.js" defer></script>
@@ -65,7 +65,7 @@ $contenidoMain = $controlador->obtenerContenidoMain();
                     height="16" /></label>
             <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar..." />
         </search>
-        <a href="admin.php" aria-current="page" , title="Ir a la página de administración"><img
+        <a href="admin.php" aria-current="page" title="Ir a la página de administración"><img
                 src="../multimedia/admin.png" alt="icono admin" width="16" height="16" />Admin</a>
     </div>
 

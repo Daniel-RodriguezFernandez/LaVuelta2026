@@ -128,11 +128,11 @@ class ControladorAdmin
                 <form action="controladorAdmin.php" method="post">
                     <p>
                         <label for="usuario">Usuario:</label>
-                        <input type="text" id="usuario" name="usuario" required>
+                        <input type="text" id="usuario" name="usuario" required />
                     </p>
                     <p>
                         <label for="password">Contraseña:</label>
-                        <input type="password" id="password" name="password" required>
+                        <input type="password" id="password" name="password" required />
                     </p>
                     <button type="submit" name="accion" value="login">Iniciar sesión</button>
                 </form>
@@ -177,7 +177,7 @@ class ControladorAdmin
                     <form action="controladorAdmin.php" method="post">
                         <p>
                             <label for="num_etapa">Número de etapa (1 - 21):</label>
-                            <input type="number" id="num_etapa" name="num_etapa" min="1" max="21" required>
+                            <input type="number" id="num_etapa" name="num_etapa" min="1" max="21" required />
                         </p>
                         <button type="submit" name="accion" value="obtenerClasificaciones">Cargar clasificaciones</button>
                     </form>

@@ -136,22 +136,22 @@ button {
 /* Especificidad: 011, 011 */
 button:hover,
 button:focus {
-    color: var(--color-principal);/*ADVERTENCIA: redefinición de la propiedad con valor original --color-blanco */
-    background-color: var(--color-secundario);/*ADVERTENCIA: redefinición de la propiedad con valor original --color-principal */
+    color: var(--color-principal);
+    background-color: var(--color-secundario);
 }
 
 /* Especificidad: 002 */
 header>button {
-    font-size: 1.5em;/*ADVERTENCIA: redefinición de la propiedad con valor original 1em */
+    font-size: 1.5em;
     line-height: 1;
-    border-color: var(--color-blanco);/*ADVERTENCIA: redefinición de la propiedad con valor original --color-principal */
-    padding: 0.2em 0.5em;/*ADVERTENCIA: redefinición de la propiedad con valor original 0.5em 1em */
+    border-color: var(--color-blanco);
+    padding: 0.2em 0.5em;
 }
 
 /* Especificidad: 012 */
 header>button[aria-expanded="true"] {
-    color: var(--color-principal);/*ADVERTENCIA: redefinición de la propiedad con valor original --color-blanco */
-    background-color: var(--color-secundario);/*ADVERTENCIA: redefinición de la propiedad con valor original --color-principal */
+    color: var(--color-principal);
+    background-color: var(--color-secundario);
 }
 
 /* Especificidad: 011 */

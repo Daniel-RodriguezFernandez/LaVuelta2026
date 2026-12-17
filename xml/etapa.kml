@@ -37,60 +37,51 @@
       <styleUrl>#estiloRuta</styleUrl>
       <LineString>
         <tessellate>1</tessellate>
-        <coordinates>-3.60947,36.74584,86.0
--3.56318,36.74475,20.0
--3.53779,36.78927,72.0
--3.54181,36.81285,104.0
--3.58199,36.84094,327.0
--3.5643,36.83974,470.0
--3.53848,36.87248,822.0
--3.55219,36.90862,711.0
--3.58348,36.93014,536.0
--3.61632,36.92958,743.0
--3.60145,36.95661,865.0
--3.61073,36.98562,739.0
--3.59423,36.99053,748.0
--3.62672,37.00918,734.0
--3.64808,37.04933,847.0
--3.72447,36.9904,1142.0
--3.72558,36.93527,1350.0
--3.78451,36.95579,1034.0
--3.85438,36.95712,853.0
--3.87142,36.98889,863.0
--3.94195,37.03078,1036.0
--3.97084,37.02244,885.0
--3.9654,37.04155,831.0
--3.98928,37.06835,740.0
--3.98569,37.13059,705.0
--3.94905,37.16655,619.0
--3.95744,37.18477,570.0
--3.94135,37.20196,511.0
--3.96354,37.23812,555.0
--3.99545,37.30426,1048.0
--4.02562,37.32316,741.0
--4.07758,37.30212,673.0
--4.08443,37.25638,561.0
--4.05384,37.19087,479.0
--4.14359,37.17222,457.0
--4.14153,37.16335,498.0</coordinates>
+        <coordinates>-3.60947,36.74584,86
+-3.56318,36.74475,20
+-3.53779,36.78927,72
+-3.54181,36.81285,104
+-3.58199,36.84094,327
+-3.56430,36.83974,470
+-3.53848,36.87248,822
+-3.55219,36.90862,711
+-3.58348,36.93014,536
+-3.61632,36.92958,743
+-3.60145,36.95661,865
+-3.61073,36.98562,739
+-3.59423,36.99053,748
+-3.62672,37.00918,734
+-3.64808,37.04933,847
+-3.72447,36.99040,1142
+-3.72558,36.93527,1350
+-3.78451,36.95579,1034
+-3.85438,36.95712,853
+-3.87142,36.98889,863
+-3.94195,37.03078,1036
+-3.97084,37.02244,885
+-3.96540,37.04155,831
+-3.98928,37.06835,740
+-3.98569,37.13059,705
+-3.94905,37.16655,619
+-3.95744,37.18477,570
+-3.94135,37.20196,511
+-3.96354,37.23812,555
+-3.99545,37.30426,1048
+-4.02562,37.32316,741
+-4.07758,37.30212,673
+-4.08443,37.25638,561
+-4.05384,37.19087,479
+-4.14359,37.17222,457
+-4.14153,37.16335,498</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </LineString>
     </Placemark>
     <Placemark>
       <name>Salida: Almuñécar</name>
-      <description>Km 0.00 - Altitud 86 m</description>
+      <description>Km 0 - Altitud 86 m</description>
       <styleUrl>#estiloSalidaMeta</styleUrl>
       <Point>
-        <coordinates>-3.60947,36.74584,86.0</coordinates>
-        <altitudeMode>clampToGround</altitudeMode>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>Meta: Loja</name>
-      <description>Km 192.80 - Altitud 498 m</description>
-      <styleUrl>#estiloSalidaMeta</styleUrl>
-      <Point>
-        <coordinates>-4.14153,37.16335,498.0</coordinates>
+        <coordinates>-3.60947,36.74584,86</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -98,7 +89,7 @@
       <description>Km 4.49 - Altitud 20 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.56318,36.74475,20.0</coordinates>
+        <coordinates>-3.56318,36.74475,20</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -106,7 +97,7 @@
       <description>Km 10.54 - Altitud 72 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.53779,36.78927,72.0</coordinates>
+        <coordinates>-3.53779,36.78927,72</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -114,7 +105,7 @@
       <description>Km 13.76 - Altitud 104 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.54181,36.81285,104.0</coordinates>
+        <coordinates>-3.54181,36.81285,104</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -122,7 +113,7 @@
       <description>Km 20.76 - Altitud 327 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.58199,36.84094,327.0</coordinates>
+        <coordinates>-3.58199,36.84094,327</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -130,7 +121,7 @@
       <description>Km 22.56 - Altitud 470 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.5643,36.83974,470.0</coordinates>
+        <coordinates>-3.56430,36.83974,470</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -139,7 +130,7 @@
       <description>Km 31.20 - Altitud 822 m</description>
       <styleUrl>#estiloPuerto</styleUrl>
       <Point>
-        <coordinates>-3.53848,36.87248,822.0</coordinates>
+        <coordinates>-3.53848,36.87248,822</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -147,7 +138,7 @@
       <description>Km 35.46 - Altitud 711 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.55219,36.90862,711.0</coordinates>
+        <coordinates>-3.55219,36.90862,711</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -155,7 +146,7 @@
       <description>Km 40.26 - Altitud 536 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.58348,36.93014,536.0</coordinates>
+        <coordinates>-3.58348,36.93014,536</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -163,7 +154,7 @@
       <description>Km 43.75 - Altitud 743 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.61632,36.92958,743.0</coordinates>
+        <coordinates>-3.61632,36.92958,743</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -171,7 +162,7 @@
       <description>Km 49.14 - Altitud 865 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.60145,36.95661,865.0</coordinates>
+        <coordinates>-3.60145,36.95661,865</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -179,7 +170,7 @@
       <description>Km 53.79 - Altitud 739 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.61073,36.98562,739.0</coordinates>
+        <coordinates>-3.61073,36.98562,739</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -187,7 +178,7 @@
       <description>Km 55.52 - Altitud 748 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.59423,36.99053,748.0</coordinates>
+        <coordinates>-3.59423,36.99053,748</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -195,7 +186,7 @@
       <description>Km 59.35 - Altitud 734 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.62672,37.00918,734.0</coordinates>
+        <coordinates>-3.62672,37.00918,734</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -203,7 +194,7 @@
       <description>Km 65.15 - Altitud 847 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.64808,37.04933,847.0</coordinates>
+        <coordinates>-3.64808,37.04933,847</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -211,7 +202,7 @@
       <description>Km 75.56 - Altitud 1142 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.72447,36.9904,1142.0</coordinates>
+        <coordinates>-3.72447,36.99040,1142</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -220,7 +211,7 @@
       <description>Km 83.40 - Altitud 1350 m</description>
       <styleUrl>#estiloPuerto</styleUrl>
       <Point>
-        <coordinates>-3.72558,36.93527,1350.0</coordinates>
+        <coordinates>-3.72558,36.93527,1350</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -228,7 +219,7 @@
       <description>Km 89.51 - Altitud 1034 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.78451,36.95579,1034.0</coordinates>
+        <coordinates>-3.78451,36.95579,1034</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -236,7 +227,7 @@
       <description>Km 96.48 - Altitud 853 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.85438,36.95712,853.0</coordinates>
+        <coordinates>-3.85438,36.95712,853</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -244,7 +235,7 @@
       <description>Km 101.60 - Altitud 863 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.87142,36.98889,863.0</coordinates>
+        <coordinates>-3.87142,36.98889,863</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -252,7 +243,7 @@
       <description>Km 110.98 - Altitud 1036 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.94195,37.03078,1036.0</coordinates>
+        <coordinates>-3.94195,37.03078,1036</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -260,7 +251,7 @@
       <description>Km 114.38 - Altitud 885 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.97084,37.02244,885.0</coordinates>
+        <coordinates>-3.97084,37.02244,885</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -268,7 +259,7 @@
       <description>Km 116.70 - Altitud 831 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.9654,37.04155,831.0</coordinates>
+        <coordinates>-3.96540,37.04155,831</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -276,7 +267,7 @@
       <description>Km 120.49 - Altitud 740 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.98928,37.06835,740.0</coordinates>
+        <coordinates>-3.98928,37.06835,740</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -284,7 +275,7 @@
       <description>Km 127.59 - Altitud 705 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.98569,37.13059,705.0</coordinates>
+        <coordinates>-3.98569,37.13059,705</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -292,7 +283,7 @@
       <description>Km 133.33 - Altitud 619 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.94905,37.16655,619.0</coordinates>
+        <coordinates>-3.94905,37.16655,619</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -300,7 +291,7 @@
       <description>Km 136.06 - Altitud 570 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.95744,37.18477,570.0</coordinates>
+        <coordinates>-3.95744,37.18477,570</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -308,7 +299,7 @@
       <description>Km 139.10 - Altitud 511 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-3.94135,37.20196,511.0</coordinates>
+        <coordinates>-3.94135,37.20196,511</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -317,7 +308,7 @@
       <description>Km 144.90 - Altitud 555 m</description>
       <styleUrl>#estiloSprint</styleUrl>
       <Point>
-        <coordinates>-3.96354,37.23812,555.0</coordinates>
+        <coordinates>-3.96354,37.23812,555</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -326,7 +317,7 @@
       <description>Km 155.40 - Altitud 1048 m</description>
       <styleUrl>#estiloPuerto</styleUrl>
       <Point>
-        <coordinates>-3.99545,37.30426,1048.0</coordinates>
+        <coordinates>-3.99545,37.30426,1048</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -334,7 +325,7 @@
       <description>Km 161.77 - Altitud 741 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-4.02562,37.32316,741.0</coordinates>
+        <coordinates>-4.02562,37.32316,741</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -342,7 +333,7 @@
       <description>Km 167.37 - Altitud 673 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-4.07758,37.30212,673.0</coordinates>
+        <coordinates>-4.07758,37.30212,673</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -350,7 +341,7 @@
       <description>Km 173.48 - Altitud 561 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-4.08443,37.25638,561.0</coordinates>
+        <coordinates>-4.08443,37.25638,561</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -358,7 +349,7 @@
       <description>Km 181.87 - Altitud 479 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-4.05384,37.19087,479.0</coordinates>
+        <coordinates>-4.05384,37.19087,479</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>
@@ -366,7 +357,16 @@
       <description>Km 191.10 - Altitud 457 m</description>
       <styleUrl>#estiloAnonimo</styleUrl>
       <Point>
-        <coordinates>-4.14359,37.17222,457.0</coordinates>
+        <coordinates>-4.14359,37.17222,457</coordinates>
+        <altitudeMode>clampToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Meta: Loja</name>
+      <description>Km 192.8 - Altitud 498 m</description>
+      <styleUrl>#estiloSalidaMeta</styleUrl>
+      <Point>
+        <coordinates>-4.14153,37.16335,498</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>

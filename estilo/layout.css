@@ -213,9 +213,9 @@ form>button {
 
     /* Especificidad: 011 */
     nav.abierto {
-        display: flex;/*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        display: flex;
         flex-direction: column;
-        gap: 1em;/*ADVERTENCIA: redefinición de la propiedad con valor original 0.3em */
+        gap: 1em;
     }
 
     /* Especificidad: 003 */
@@ -236,24 +236,20 @@ form>button {
 
 /* Móviles */
 @media (max-width: 768px) {
-    /* Especificidad: 003, 002 */
-    body>header>nav,
-    div:has(search) {
+    /* Especificidad: 003 */
+    body>header>nav {
         flex-direction: column;
         align-items: center;
     }
 
     /* Especificidad: 002 */
-    header>button {
-        display: block;/*ADVERTENCIA: redefinición de la propiedad con valor original block */
-        margin-bottom: 0.5em;/*ADVERTENCIA: redefinición de la propiedad con valor original 1em */
+    div:has(search) {
+        align-items: center;
     }
 
-    /* Especificidad: 011 */
-    nav.abierto {
-        display: flex;/*ADVERTENCIA: redefinición de la propiedad con valor original flex */
-        flex-direction: column;/*ADVERTENCIA: redefinición de la propiedad con valor original column */
-        gap: 1em;/*ADVERTENCIA: redefinición de la propiedad con valor original 1em */
+    /* Especificidad: 002 */
+    header>button {
+        margin-bottom: 0.5em;/*ADVERTENCIA: redefinición de la propiedad con valor original 1em */
     }
 
     /* Especificidad: 003 */
