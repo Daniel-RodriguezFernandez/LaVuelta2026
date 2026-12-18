@@ -12,8 +12,8 @@ declare(strict_types=1); // Comprobación estricta de tipos
  * Juan Manuel Cueva Lovelle
  * Versión 2.0 - 27/11/2026 - crispelayo
  * solucionados etapa 1, 3 y 21
- * 
- * 
+ *
+ *
  * Universidad de Oviedo
  */
 
@@ -70,7 +70,7 @@ class ScraperVuelta
     ) {
     }
 
-    
+
     private function descargarHtml(): string
     {
         $context = stream_context_create([
@@ -156,7 +156,7 @@ class ScraperVuelta
             $penalizacion = ($columnas->length > 8)
                     ? trim(preg_replace('/\s+/', ' ', $columnas->item(8)->textContent))
                     : '0';
-          
+
 
             $this->corredores[] = new Corredor(
                 $puesto,

@@ -1,13 +1,13 @@
 <?php
 /*
  * Clase GestorBaseDatos - Capa de Modelo y Persistencia (LaVuelta2026)
- * 
+ *
  * Gestiona la conexión con el servidor MySQL, la creación y mantenimiento de la
  * base de datos en Tercera Forma Normal (3FN), la importación de datos desde
  * ficheros heterogéneos (SQL, CSV, JSON y XML), la extracción web mediante scraping
  * y las consultas SQL necesarias para generar las clasificaciones oficiales de LaVuelta 2026.
  *
- * v1 - Jaime Solís Martínez 
+ * v1 - Jaime Solís Martínez
  * v2 - B. Cristina Pelayo García-Bustelo
  */
 
@@ -32,7 +32,7 @@ class GestorBaseDatos
         $this->password = "DBPSWDSEW";
         $this->database = "lavuelta2026";
     }
-    
+
     /* Establece una conexión con el servidor de bases de datos MySQL */
     private function conectarServidor(): mysqli
     {
@@ -41,7 +41,7 @@ class GestorBaseDatos
         } catch (mysqli_sql_exception $e) {
             throw new Exception("No se pudo conectar con el servidor de base de datos: " . $e->getMessage());
         }
-    }   
+    }
 
     /* Establece una conexión con la base de datos */
     private function conectarBaseDatos(): mysqli
@@ -448,7 +448,7 @@ class GestorBaseDatos
             $conexion?->close();
         }
     }
-    
+
     /* Método que abre una única conexión, detecta cual es la última etapa y devuelve todos los datos de las clasificaciones */
     public function obtenerDatosClasificaciones(): array
     {

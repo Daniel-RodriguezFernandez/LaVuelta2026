@@ -1,7 +1,7 @@
 <?php
 /*
  * Clase ControladorClasificaciones - Capa de Controlador (LaVuelta2026)
- * 
+ *
  * Coordina la obtención de los datos desde el modelo (Gestor) y prepara
  * el contenido HTML formateado y escapado para la vista pública (clasificaciones.php).
  *

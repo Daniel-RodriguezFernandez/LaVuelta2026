@@ -1,12 +1,12 @@
 <?php
 /*
  * Clase Autenticacion - Seguridad y Control de Sesión (LaVuelta2026)
- * 
+ *
  * Gestiona el inicio y cierre de sesión del administrador del sistema,
  * regenerando el identificador de sesión y almacenando mensajes de estado.
- * 
+ *
  * Se utiliza hash y password_verify (para no dejar la pass vista)
- * el hash se ha generado con password_hash("lavuelta2026", PASSWORD_DEFAULT) 
+ * el hash se ha generado con password_hash("lavuelta2026", PASSWORD_DEFAULT)
  *
  * v1 - B. Cristina Pelayo García-Bustelo
  */
@@ -18,7 +18,7 @@ class Autenticacion
     private const USUARIO_ADMIN = "admin";
     private const PASSWORD_HASH = '$2y$12$As4/qGKqvcfOeAGepd8kpOToZXEcemn5yFeQ3KamNLnWDAPR1yblG';
 
-     /* Valida las credenciales e inicia la sesión del administrador */
+    /* Valida las credenciales e inicia la sesión del administrador */
     public function login(string $usuario, string $password): void
     {
         $usuario = trim($usuario);

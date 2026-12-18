@@ -166,8 +166,8 @@ search img {
     cursor: pointer;
 }
 
-/* Especificidad: 013 */
-div:has(search)>a>img {
+/* Especificidad: 004 */
+nav:has(search)>a>img {
     vertical-align: middle;
     margin-right: 0.3em;
 }

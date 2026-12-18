@@ -1,7 +1,7 @@
 <?php
 /*
  * Clase ControladorAdmin - Capa de Controlador (LaVuelta2026)
- * 
+ *
  * Gestiona las peticiones POST procedentes del panel de administración (admin.php),
  * verifica la autenticación del usuario, delega las operaciones en el modelo (GestorBaseDatos),
  * aplica el patrón Post/Redirect/Get mediante variables de sesión y genera el contenido

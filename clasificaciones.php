@@ -89,7 +89,7 @@ $contenidoMain = $controlador->obtenerContenidoMain();
       </ol>
     </nav>
     <!-- Herramientas -->
-    <div>
+    <nav aria-label="Herramientas">
       <search aria-label="Buscador">
         <label for="busqueda"
           ><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16"
@@ -104,7 +104,7 @@ $contenidoMain = $controlador->obtenerContenidoMain();
       <a href="php/admin.php" title="Ir a la página de administración"
         ><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />Admin</a
       >
-    </div>
+    </nav>
     <main>
       <?= $contenidoMain ?>
     </main>
