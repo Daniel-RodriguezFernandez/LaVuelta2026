@@ -3,10 +3,17 @@
 class Buscador {
   #lupa;
   #entrada;
+  #mensaje;
 
   constructor() {
     this.#lupa = document.querySelector("search > label > img");
     this.#entrada = document.querySelector("search > input");
+
+    // Párrafo para avisar cuando no hay coincidencias
+    this.#mensaje = document.createElement("p");
+    this.#mensaje.setAttribute("role", "status");
+    // Se coloca fuera del <search> para no quedar dentro de su borde
+    this.#entrada.closest("search").after(this.#mensaje);
 
     this.#lupa.addEventListener("click", this.buscar.bind(this));
     this.#entrada.addEventListener(
@@ -54,7 +61,13 @@ class Buscador {
       nodo = recorrido.nextNode();
     }
 
-    // 5) Se resalta cada aparición con un elemento <mark>
+    // 5) Si no hay coincidencias se muestra el aviso
+    if (resultados.length === 0) {
+      this.#mensaje.textContent = "No se han encontrado resultados";
+      return;
+    }
+
+    // 6) Se resalta cada aparición con un elemento <mark>
     resultados.forEach((nodo) => {
       const partes = nodo.textContent.split(
         new RegExp(`(${textoBuscar})`, "gi"),
@@ -68,9 +81,16 @@ class Buscador {
         }),
       );
     });
+
+    // 7) Se desplaza la ventana hasta la primera coincidencia
+    const primeraMarca = document.querySelector("mark");
+    if (primeraMarca) {
+      primeraMarca.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
   }
 
   limpiar_busqueda() {
+    this.#mensaje.textContent = "";
     document.querySelectorAll("mark").forEach((marca) => {
       marca.replaceWith(document.createTextNode(marca.textContent));
     });

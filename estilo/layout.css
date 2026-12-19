@@ -58,11 +58,26 @@ nav:has(search) {
     justify-self: end;
     gap: 1em;
     margin: 0 1em;
+    position: relative;
 }
 
 /* Especificidad: 001 */
 search {
     border: 0.1em solid;
+}
+
+/* Especificidad: 003 */
+nav:has(search)>p {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin: 0.25em 0 0;
+    white-space: nowrap;
+}
+
+/* Especificidad: 013 */
+nav:has(search)>p:empty {
+    display: none;
 }
 
 /* Especificidad: 012 */
@@ -81,6 +96,14 @@ body>main {
 /* Especificidad: 002 */
 main pre {
     overflow-x: auto;
+}
+
+/* Especificidad: 003 */
+section:has(pre)>h3 {
+    position: sticky;
+    top: 0;
+    margin: 0;
+    padding: 0.5em 0;
 }
 
 /* Especificidad: 002 */
@@ -259,6 +282,15 @@ form>button {
     /* Especificidad: 002 */
     nav:has(search) {
         align-items: center;
+    }
+
+    /* Especificidad: 003 */
+    nav:has(search)>p {
+        position: static;/*ADVERTENCIA: redefinición de la propiedad con valor original absolute */
+        white-space: normal;/*ADVERTENCIA: redefinición de la propiedad con valor original nowrap */
+        max-width: 100%;
+        margin-top: 0;/*ADVERTENCIA: redefinición de la propiedad con valor original 0.25em */
+        text-align: center;
     }
 
     /* Especificidad: 002 */
