@@ -263,6 +263,8 @@ class Etapa {
           $(document.createElement("img")).attr({
             src: $(fotografia).text().trim(),
             alt: `Fotografía ${indice + 1} de la etapa ${nombre}`,
+            width: 640,
+            height: 480,
           }),
         );
       });
